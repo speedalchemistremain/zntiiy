@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
